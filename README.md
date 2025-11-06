@@ -20,8 +20,8 @@ For the FAKE images, we generated the equivalent of CIFAR-10 with Stable Diffusi
 There are 100,000 images for training (50k per class) and 20,000 for testing (10k per class)
 
 ## Papers with Code
-The dataset and all studies using it are linked using [Papers with Code](https://paperswithcode.com/dataset/cifake-real-and-ai-generated-synthetic-images)
-[https://paperswithcode.com/dataset/cifake-real-and-ai-generated-synthetic-images](https://paperswithcode.com/dataset/cifake-real-and-ai-generated-synthetic-images)
+The dataset and all studies using it are linked using [Papers with Code](https://huggingface.co/papers/2303.14126)
+[https://paperswithcode.com/dataset/cifake-real-and-ai-generated-synthetic-images](https://huggingface.co/papers/2303.14126)
 
 
 ## References
